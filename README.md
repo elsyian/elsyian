@@ -1,11 +1,4 @@
-### Hi, I'm Ben 👋
-
-Cyber security consultant based in London. I work on security architecture, threat modelling and risk for public-sector
-clients. Before that I spent three years building network detection & access control deployments for enterprise
-customers, and a year doing security research for UK defence.
-
-This GitHub is where I build things to understand them properly: small, readable tools that turn the work I do day to day
-into something I can run, break and improve.
+### Hi, I'm Ben :)
 
 #### 🛠️ Projects
 
@@ -24,10 +17,6 @@ into something I can run, break and improve.
 **Network & cloud:** NDR · NAC · identity & access · zero trust · AWS<br>
 **Frameworks:** MITRE ATT&CK · NIST CSF · ISO 27001 · NCSC CAF · Secure by Design<br>
 **Code & tooling:** Python · Splunk · scripting & automation · VirtualBox
-
-#### 🎓 Background
-
-BSc (Hons) Cyber Security Management, Bournemouth University (First Class)
 
 #### 📫 Find me
 
