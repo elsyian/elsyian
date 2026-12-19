@@ -1,8 +1,4 @@
-### Hi, I'm Ben 👋
-
-I build small, readable security tools: mostly defensive, mostly Python, all with tests.
-This is where I take ideas from threat modelling, detection engineering, cloud security and AI security
-and turn them into something I can run, break and improve.
+### Hi, I'm Ben :)
 
 #### 🛠️ Projects
 
